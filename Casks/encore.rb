@@ -15,6 +15,8 @@ cask "encore" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "Encore.app"
 
   zap trash: [
