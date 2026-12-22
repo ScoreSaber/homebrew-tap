@@ -1,9 +1,9 @@
 cask "encore" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.18"
-  sha256 arm:   "fba4f899cc1d464c70f6910f05f32022eef975ae4f31698e614700cdf2997457",
-         intel: "c851b5b8767e12035b1acfdbd9d715f68a25c9396f22ab5c87578fa689187fed"
+  version "0.2.19"
+  sha256 arm:   "188d78a8e4fa10ab95d41c564f7c7836b490e329d0981c4450a8c3cf02704a32",
+         intel: "50eb475c6834b4982bac739a9a17a6d0460ce8957baab40ee95b9c01bb82d608"
 
   url "https://github.com/ScoreSaber/encore/releases/download/v#{version}/Encore-#{version}-macos-#{arch}.dmg"
   name "Encore"
